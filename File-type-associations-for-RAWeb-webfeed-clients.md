@@ -33,7 +33,7 @@ set **Command line option** to **Optional**.
 
 Navigate to **User Configuration > Administrative Templates > Windows Components > Remote Desktop Services > RemoteApp and Desktop Connections**.
 
-**Edit **the policy setting **Specify default connection URL**. Click **Enabled** and** enter the URL** to the webfeed below. Click OK.
+Edit the policy setting **Specify default connection URL**. Click **Enabled** and enter the URL to the webfeed below. Click OK.
 
 ![][2]
 
@@ -41,6 +41,6 @@ Navigate to **User Configuration > Administrative Templates > Windows Component
 
 ## Add document icons
 
-If you want a custom icon displayed for a particular file type, put an **ICO **file into the **icon **folder** **with the same name as the rdp file followed by a dot (.) and then the file extension.
+If you want a custom icon displayed for a particular file type, put an **ICO** file into the icon folder with the same name as the rdp file followed by a dot (.) and then the file extension.
 
 Example: To set an icon for all XLS files which will open in Excel 2010 (Excel2010.rdp) your would need an icon file named: Excel2010.xls.ico
