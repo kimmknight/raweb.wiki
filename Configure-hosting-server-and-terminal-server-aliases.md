@@ -10,8 +10,14 @@ _Using `<add key="TerminalServerAliases" value="WIN-SGPBICA0161=Win-RemoteApp;" 
 | ![image](https://github.com/user-attachments/assets/edbfce9f-c9df-4c52-b353-9efaf027c639) | ![image](https://github.com/user-attachments/assets/21a8dc0c-b148-4512-9901-93408de26f5e) |
 | ![image](https://github.com/user-attachments/assets/7528f048-07d8-420a-bc1d-7a16d93a39d3) | ![image](https://github.com/user-attachments/assets/3afa8501-6057-433c-94a8-6b7cb6e26397) |
 
+# Method 1: RAWeb web interface
 
-# Method 1: IIS Manager
+1. Sign in to the web interface with an account that is a memeber of the Local Administrators group.
+2. On the left navigation rail, click the *Policies* button.
+3. Click *Configure aliases for terminal servers*.
+4. In the dialog, set the *State* to *Enabled*. Under *Options*, click *Add* to add a new alias. For *Key*, specify the name of the server. For *value*, specify the alias you want to use. Click *OK* to save the alias(es).
+
+# Method 2: IIS Manager
 
 1. Once RAWeb is installed, open **IIS Manager** and expand the tree in the **Connections pane** on the left side until you can see the **RAWeb** application. The default name is **RAWeb**, but it may have a different name if you performed a manual installation to a different folder. Click on the **RAWeb** application.
 2. In the **Features View**, double click **Configuration Editor**
@@ -27,7 +33,7 @@ _Using `<add key="TerminalServerAliases" value="WIN-SGPBICA0161=Win-RemoteApp;" 
 7. In the **Actions pane**, click **Apply** to save your changes.
 ![image](https://github.com/user-attachments/assets/f8ebe0d9-fb4d-495e-a32b-48870302b1a7)
 
-# Method 2. Directly edit `Web.config`.
+# Method 3. Directly edit `Web.config`.
 
 1. Open **File Explorer** and navigate to the RAWeb directory. The default installation directory is `C:\inetpub\RAWeb`.
 2. Open `Web.config` in a text editor.
