@@ -14,6 +14,9 @@ Open PowerShell. Then, run the following script. It will prompt you for the full
 ```powershell
 $rawebUrl = Read-Host "Enter the full URL (include the protocol) to your installation of RAWeb:"
 
+# Bypass SSL certificate validation for the current session
+[System.Net.ServicePointManager]::ServerCertificateValidationCallback = { $true }
+
 try {
     $webRequest = [Net.WebRequest]::Create($rawebUrl)
     $webRequest.GetResponse() | Out-Null # we do not need the response, just the connection
