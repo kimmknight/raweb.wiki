@@ -1,6 +1,6 @@
 By default, RAWeb will typically install to **c:\inetpub\RAWeb**.
 
-Drop a **.rdp** file into the **resources** folder to publish it.
+Drop a **.rdp** file into the **App_Data\resources** folder to publish it.
 
 To add images, you can drop a **.ico** or **.png** file in with the same name.
 
@@ -10,7 +10,7 @@ You can also create subfolders in here to sort your RemoteApps/desktops into gro
 
 You can optionally provide different RemoteApps/desktops to different users based on their username or group membership.
 
-Inside the RAWeb folder, you will find a folder called **multiuser-resources**.
+Inside the RAWeb folder, you will find a folder called **App_Data\multiuser-resources**.
 
 It contains the folders:
 
