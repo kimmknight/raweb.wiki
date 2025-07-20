@@ -14,7 +14,7 @@ Local credentials should work in all scenarios.
 
 For domain credentials, the machine with the RAWeb installation must have permission to enumerate groups and their members. RAWeb uses group membership to restrict access to resources hosted on RAWeb. If RAWeb cannot search group memberships, resources will not load and authentication may fail. This is most likely an issue with complex domain forests that contain one-way trusts.
 
-If necessary, you may change the credentials used by the RAWeb application in IIS. See the instructions below:
+If necessary, you may change the credentials used by the RAWeb application in IIS so that it uses an account with permission to list groups and view group memberships. See the instructions below:
 
 <details>
 <summary>Instructions</summary>
