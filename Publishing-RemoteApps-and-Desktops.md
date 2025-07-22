@@ -4,7 +4,7 @@ RAWeb can publish RDP files from any device. RAWeb can also publish RemoteApps s
 
 ## Standard RDP files
 
-RDP files should be placed in **C:\\inetpub\RAWebApp_Data\resources**. Any RDP file in this folder will be automatically published.
+RDP files should be placed in **C:\\inetpub\RAWeb\App_Data\resources**. Any RDP file in this folder will be automatically published.
 
 You can create subfolders to sort your RemoteApps and desktops into groups. RemoteApps and desktops are organized into sections on the RAWeb web interface based on subfolder name.
 
