@@ -14,6 +14,10 @@ To add icons, specify a **.ico** or **.png** file in with the same name as the *
 - For desktops, if the icon width and height are not the same, RAWeb will assume that the icon file represents the destkop wallpaper. When an icon is needed for the desktop, RAWeb will place the wallpaper into the blue rectangle section of Windows 11's This PC icon. RAWeb will directly use the wallpaper on the devices tab of the web interface when the display mode is set to card.
 - RAWeb's interface can use dark mode icons and wallpapers. Add "-dark" to the end of the icon name to specify a dark-mode icon or wallpaper.
 
+<img width="600" alt="" src="https://github.com/user-attachments/assets/28276875-8592-48f5-8db6-975d23136cff" />
+
+<br />
+<br />
 You can also configure RAWeb to restrict which users see certain RDP files.
 
 ### Configure security permissions
