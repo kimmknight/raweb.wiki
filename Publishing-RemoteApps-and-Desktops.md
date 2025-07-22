@@ -4,7 +4,7 @@ RAWeb can publish RDP files from any device. RAWeb can also publish RemoteApps s
 
 ## Standard RDP files
 
-RDP files should be placed in the **App_Data\resources**. Any RDP file in this folder will be automatically published.
+RDP files should be placed in **C:\\inetpub\RAWebApp_Data\resources**. Any RDP file in this folder will be automatically published.
 
 You can create subfolders to sort your RemoteApps and desktops into groups. RemoteApps and desktops are organized into sections on the RAWeb web interface based on subfolder name.
 
@@ -22,7 +22,7 @@ You can also configure RAWeb to restrict which users see certain RDP files.
 
 ### Configure security permissions
 
-By default, the **App_Data\resources** can be read by any user in the **Users** group.
+By default, the **App_Data\resources** folder can be read by any user in the **Users** group.
 
 RAWeb uses standard Windows security descriptors when determining user access to files in the **App_Data\resources** folder. Configure security permissions via the security tab in the folder or files properties. For more information, see [Configuring RAWeb for a multi-user environment > Permissions](https://github.com/kimmknight/raweb/wiki/Configuring-RAWeb-for-a-multi-user-environment#permissions).
 
