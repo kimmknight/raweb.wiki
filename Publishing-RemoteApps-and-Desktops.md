@@ -47,7 +47,7 @@ RAWeb can publish RDP files from `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows 
 Use [RemoteApp Tool](https://github.com/kimmknight/remoteapptool) to add, remove, and configure RemoteApps in the registry. 
 
 1. Open **RemoteApp Tool**.
-2. Click the green plus icon in the bottom-right corner to **Add a new RemoteApp**. Find the executable for the application you want to add.<br/><img width="400" alt="" src="https://github.com/user-attachments/assets/97a0db8c-768d-4f8c-89c6-5f597d1276ea" />
+2. Click the green plus icon in the bottom-left corner to **Add a new RemoteApp**. Find the executable for the application you want to add.<br/><img width="400" alt="" src="https://github.com/user-attachments/assets/97a0db8c-768d-4f8c-89c6-5f597d1276ea" />
 3. The application you added should now appear in the list of applications. **Double click** it in the list to configure the properties.
 4. Set **TSWebAccess** to **Yes**. You may configure other options as well. Remember to click **Save** when you are finished.<br/><img width="400" alt="image" src="https://github.com/user-attachments/assets/89e0db48-c585-4b08-8cd1-ab18fe0343f1" />
 
