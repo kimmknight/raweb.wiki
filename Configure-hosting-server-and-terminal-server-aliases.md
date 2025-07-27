@@ -20,18 +20,9 @@ _Using `<add key="TerminalServerAliases" value="WIN-SGPBICA0161=Win-RemoteApp;" 
 # Method 2: IIS Manager
 
 1. Once RAWeb is installed, open **IIS Manager** and expand the tree in the **Connections pane** on the left side until you can see the **RAWeb** application. The default name is **RAWeb**, but it may have a different name if you performed a manual installation to a different folder. Click on the **RAWeb** application.
-2. In the **Features View**, double click **Configuration Editor**
-![image](https://github.com/user-attachments/assets/c7995f2b-ac20-4afd-9e71-5c20613b9aa7)
-3. Change the **Section** to **appSettings**.
-![image](https://github.com/user-attachments/assets/163463ab-4bec-408f-a74a-7f85e3216f59)
-4. In the **Actions pane**, click **Edit Items** to open the **Collection Editor**. A new window will appear.
-![image](https://github.com/user-attachments/assets/2e68c9ed-c9f2-4847-b9e5-88a468828170)
-5. In the **Collection Editor** window, click **Add**.
-![image](https://github.com/user-attachments/assets/50eeb7a4-0260-4bf0-bfae-4c945611327e)
-6. Specify the properties. For **key**, use _TerminalServerAliases_. For **value**, specify the aliases with the format _ServerName1=Alias 1;_. You can specify multiple aliases separated by semicolons. When you are finished, close the **Collection Editor** window.
-![image](https://github.com/user-attachments/assets/c2a2b4dd-5706-4e52-8ff9-8503952016a7)
-7. In the **Actions pane**, click **Apply** to save your changes.
-![image](https://github.com/user-attachments/assets/f8ebe0d9-fb4d-495e-a32b-48870302b1a7)
+2. In the **Features View**, double click **Application Settings**<br/><img width="860" src="https://github.com/user-attachments/assets/3bd6746a-98db-47f8-9a23-9d9544a7dccf" />
+3. In the **Actions pane**, click **Add** to open the **Add Application Setting** dialog.<br/><img width="860" src="https://github.com/user-attachments/assets/8b210a24-3672-438e-a9a6-d76385a2bf23" />
+4. Specify the properties. For **Name**, use _TerminalServerAliases_. For **Value**, specify the aliases with the format _ServerName1=Alias 1;_. You can specify multiple aliases separated by semicolons. When you are finished, click **OK**.
 
 # Method 3. Directly edit `appSettings.config`.
 
