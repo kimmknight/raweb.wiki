@@ -24,7 +24,7 @@ You can also configure RAWeb to restrict which users see certain RDP files.
 
 By default, the **App_Data\resources** folder can be read by any user in the **Users** group.
 
-RAWeb uses standard Windows security descriptors when determining user access to files in the **App_Data\resources** folder. Configure security permissions via the security tab in the folder or files properties. For more information, see [Configuring RAWeb for a multi-user environment > Permissions](https://github.com/kimmknight/raweb/wiki/Configuring-RAWeb-for-a-multi-user-environment#permissions).
+RAWeb uses standard Windows security descriptors when determining user access to files in the **App_Data\resources** folder. Configure security permissions via the security tab in the folder or files properties. For more information, see [Configuring user‐based access to resources in the resources folder](https://github.com/kimmknight/raweb/wiki/Configuring-user%E2%80%90based-access-to-resources-in-the-resources-folder).
 
 ### Use folder-based permissions
 
