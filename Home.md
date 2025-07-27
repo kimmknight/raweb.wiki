@@ -1,6 +1,6 @@
 ## Get started
 
-The easiest way to get started with RAWeb is to install it with our installation script. Follow the steps below:
+The easiest way to get started with RAWeb is to install it with our installation script. Before you install RAWeb, review our [supported environments documentation](https://github.com/kimmknight/raweb/wiki/Supported-environments). Follow the steps below:
 
 1. **Open PowerShell as an administrator**
    Press the Windows key + X, then select PowerShell (Administrator) or Terminal (Administrator).
