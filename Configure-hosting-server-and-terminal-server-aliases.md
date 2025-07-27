@@ -33,11 +33,11 @@ _Using `<add key="TerminalServerAliases" value="WIN-SGPBICA0161=Win-RemoteApp;" 
 7. In the **Actions pane**, click **Apply** to save your changes.
 ![image](https://github.com/user-attachments/assets/f8ebe0d9-fb4d-495e-a32b-48870302b1a7)
 
-# Method 3. Directly edit `Web.config`.
+# Method 3. Directly edit `appSettings.config`.
 
 1. Open **File Explorer** and navigate to the RAWeb directory. The default installation directory is `C:\inetpub\RAWeb`.
-2. Open `Web.config` in a text editor.
-3. If there is no `appSettings` element inside the `configuration` element, add `<appSettings></appSettings>` inside of the `configuration` element.
+2. Navigate to `App_Data`.
+3. Open `appSettings.config` in a text editor.
 4. Inside the `appSettings` element, add: `<add key="TerminalServerAliases" value="" />`
 5. Edit the value attribute to specify the aliases. You can specify aliases with the format _ServerName1=Alias 1;ServerName2=Alias 2;_.
 6. Save the file.
