@@ -1,5 +1,5 @@
 <br/>
-### Documentation
+<h3>Documentation</h3>
 
 * [Publishing RemoteApps and Desktops](https://github.com/kimmknight/raweb/wiki/Publishing-RemoteApps-and-Desktops)
   - [File type associations](https://github.com/kimmknight/raweb/wiki/File-type-associations-for-RAWeb-webfeed-clients)
