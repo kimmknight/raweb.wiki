@@ -1,0 +1,51 @@
+In addition to accessing resources from the RAWeb web interface, you can also access resources via:
+- RemoteApp and Desktop Connections (RADC) on Windows
+- Workspaces in Windows App (formerly Microsoft Remote Desktop) on macOS, Android, iOS, and iPadOS
+
+> [!IMPORTANT]
+> This feature will only work if RAWeb is using an SSL certificate that is trusted on every device that attempts to access the resources in RAWeb.\
+> Refer to [Trusting the RAWeb server](https://github.com/kimmknight/raweb/wiki/Trusting-the-RAWeb-server-(Fix-security-error-5003)) for more details and instructions for using a trusted SSL certificate.\
+> We recommend [using a certificate from a globally trusted certificate authority](https://github.com/kimmknight/raweb/wiki/Trusting-the-RAWeb-server-(Fix-security-error-5003)#option-2-use-a-certificate-from-a-trusted-certificate-authority).
+
+## Identify your workspace URL or email address
+
+Before you can add RAWeb's resources to RADC or Windows App, you need to know the URL for the workspace. Follow these instructions for finding your workspace URL.
+
+1. Navigate to your RAWeb installation's web interface from the device with RADC or Windows App. *This step is important; If you cannot access the web interface from the device with RADC or Windows App, your workspace URL will not work.*
+2. Sign in to RAWeb.
+3. Navigate to RAWeb settings.
+    - For most users, access settings by clicking or tapping **Settings** in the bottom-left corner of the screen.
+    - If you or your administrator have configured RAWeb to use *simple mode*, click or tap the settings icon next to you username in the top-right area of the titlebar.
+4. In the **Workspace URL** section, click or tap **Copy workspace URL** or **Copy email address**. Use this URL or email address when adding a workspace.
+
+Now, jump to one of the follow sections based on which device you are using:
+- Windows - RemoteApp and Desktop Connections
+- macOS - Windows App
+- Android - Windows App
+- iPadOS - Windows App Mobile
+- iOS - Windows App Mobile
+
+> [!NOTE]
+> Windows App on Windows does not support adding workspaces via URL or email address.\
+> Instead, use RemoteApp and Desktop Connections.
+
+## Windows via RemoteApp and Desktop Connections
+
+1. Right click the Start menu (or press the Windows key + X) and choose **Run**.
+2. In the **Run** dialog, type *control.exe*. Click **OK**. **Control Panel** will open.<br/><img width="380" src="https://github.com/user-attachments/assets/c5501233-6ef0-48b4-b10d-026139d90c0f" />
+3. If needed, change the view from **Category** to **Small icons** or **Large icons**.<br/><img width="830" src="https://github.com/user-attachments/assets/f4551b21-bea4-42bd-9bf0-be728d3d2d39" />
+4. Click **RemoteApp and Desktop Connections** in the list.<br/><img width="830" src="https://github.com/user-attachments/assets/6d3eccd5-eb60-4573-9d09-ec178aa95dbc" />
+5. On the left side, click **Access RemoteApp and desktops**.<br/><img width="830" src="https://github.com/user-attachments/assets/f3f997d2-3bbe-4965-b3ec-675a5565111c" />
+6. In the **Access RemoteApp and desktops** window, enter the workspace URL or email address from __. Click **Next** to continue to the next step.<br/><img width="586" src="https://github.com/user-attachments/assets/bde8567d-dbff-47d7-81f1-695de517d01e" />
+7. Review the information. Then, click **Next** to connect.
+8. You will see an **Adding connection resources** message. During this step, resources and icons are downloaded from RAWeb. Depending on the number of resources, this may take a while.
+    - If you see a **Windows Security** dialog with the message *Your credentials did not work*, enter the credentials you use to sign in to the RAWeb web interface.<br/><img width="586" src="https://github.com/user-attachments/assets/d69d8074-78a2-4774-8ba0-9e1a08d083f0" /><br/><img width="456" src="https://github.com/user-attachments/assets/e84cb7e8-48ff-4d82-bfee-d49c682a2fd6" />
+9. If the connection succeeded, you will see a message indicating the connection name and URL and the programs and desktops that have been added to the Start menu.<br/>Windows will periodically update the connection. You may also manually force the connection to update via the control panel.<br/><img width="586" src="https://github.com/user-attachments/assets/12967053-a025-4ec8-ac56-ebd4d5da109c" />
+
+
+
+
+
+
+
+
