@@ -19,11 +19,11 @@ Before you can add RAWeb's resources to RADC or Windows App, you need to know th
 4. In the **Workspace URL** section, click or tap **Copy workspace URL** or **Copy email address**. Use this URL or email address when adding a workspace.
 
 Now, jump to one of the follow sections based on which device you are using:
-- Windows - RemoteApp and Desktop Connections
-- macOS - Windows App
-- Android - Windows App
-- iPadOS - Windows App Mobile
-- iOS - Windows App Mobile
+- [Windows - RemoteApp and Desktop Connections](#windows-via-remoteapp-and-desktop-connections)
+- [macOS - Windows App](#macos-via-windows-app)
+- [Android - Windows App](#android-via-windows-app)
+- [iPadOS - Windows App Mobile](#ios-and-ipados-via-windows-app)
+- [iOS - Windows App Mobile](#ios-and-ipados-via-windows-app)
 
 > [!NOTE]
 > Windows App on Windows does not support adding workspaces via URL or email address.\
