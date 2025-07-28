@@ -1,3 +1,5 @@
+# Documentation
+
 * [Publishing RemoteApps and Desktops](https://github.com/kimmknight/raweb/wiki/Publishing-RemoteApps-and-Desktops)
   - [File type associations](https://github.com/kimmknight/raweb/wiki/File-type-associations-for-RAWeb-webfeed-clients)
   - [Resource folder permissions](https://github.com/kimmknight/raweb/wiki/Configuring-user%E2%80%90based-access-to-resources-in-the-resources-folder)
