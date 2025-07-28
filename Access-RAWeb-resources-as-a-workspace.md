@@ -47,12 +47,28 @@ Now, jump to one of the follow sections based on which device you are using:
 1. Install [Windows App from the App Store](https://apps.apple.com/us/app/windows-app/id1295203466).
 2. Open **Windows App**.
 3. In the menu bar, choose **Connections > Add Workspace...**.<br/><img width="477" src="https://github.com/user-attachments/assets/3b838293-83f5-4016-b828-761beefb3179" />
-4. In the **Add Workspace** dialog, enter the [workspace URL or email address](#identify-your-workspace-url-or-email-address). Change **Credentials** to the credentials you use when you sign in to the RAWeb web interface. Click **Add** to add the workspace.<br/><img width="500" src="https://github.com/user-attachments/assets/e3584a4e-ebdf-4707-a299-5604538af954" />
+4. In the **Add Workspace** sheet, enter the [workspace URL or email address](#identify-your-workspace-url-or-email-address). Change **Credentials** to the credentials you use when you sign in to the RAWeb web interface. Click **Add** to add the workspace.<br/><img width="500" src="https://github.com/user-attachments/assets/e3584a4e-ebdf-4707-a299-5604538af954" />
 5. You will see a **Setting up workspace...** message. During this step, resources and icons are downloaded from RAWeb. Depending on the number of resources, this may take a while.<br/><img width="500" src="https://github.com/user-attachments/assets/3594cd9d-d108-46fc-bade-f535449746cc" />
 
 If the connection succeeeded, you will see your apps and devices included in Windows App.
 
+## Android via Windows App
 
+1. Install [Windows App from the Play Store](https://play.google.com/store/apps/details?id=com.microsoft.rdc.androidx).
+2. Open **Windows App**.
+3. Tap the **+** button in the top-right corner of the app.
+4. Choose **Workspace**.
+4. In the **Add Workspace** dialog, enter the [workspace URL or email address](#identify-your-workspace-url-or-email-address). Change **User account** to the credentials you use when you sign in to the RAWeb web interface. Tap **Next** to add the workspace.
+5. You will see a **Setting up workspace...** message. During this step, resources and icons are downloaded from RAWeb. Depending on the number of resources, this may take a while.
+
+## iOS and iPadOS via Windows App
+
+1. Install [Windows App Mobile from the App Store](https://apps.apple.com/my/app/windows-app-mobile/id714464092).
+2. Open **Windows App**.
+3. Tap the **+** button in the top-right corner of the app.
+4. Choose **Workspace**.
+4. In the **Add Workspace** sheet, enter the [workspace URL or email address](#identify-your-workspace-url-or-email-address). Change **Credentials** to the credentials you use when you sign in to the RAWeb web interface. Tap **Next** to add the workspace.
+5. You will see a **Setting up workspace...** message. During this step, resources and icons are downloaded from RAWeb. Depending on the number of resources, this may take a while.
 
 
 
