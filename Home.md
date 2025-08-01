@@ -5,7 +5,7 @@ The easiest way to get started with RAWeb is to install it with our installation
 1. **Open PowerShell as an administrator**
    Press the Windows key + X, then select PowerShell (Administrator) or Terminal (Administrator).
 
-2. **Copy and paste the code below, then press enter.**
+2. **Copy and paste the code below<sup><a href="#footnote-2016">[1]</a></sup>, then press enter.**
 
 ```
 irm https://github.com/kimmknight/raweb/releases/latest/download/install.ps1 | iex
@@ -29,3 +29,9 @@ By default, RAWeb is available at https://127.0.0.1/RAWeb. To access RAWeb from 
 To add resources to the RAWeb interface, [refer to Publishing RemoteApps and Desktops](https://github.com/kimmknight/raweb/wiki/Publishing-RemoteApps-and-Desktops).
 
 Refer to the guides in this wiki's sidebar for more information about using RAWeb.
+
+---
+
+**Footnotes**
+
+<a name="footnote-2016">1</a>: If you are attempting to install RAWeb on Windows Server 2016, you may need to enable TLS 1.2. In PowerShell, run `[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12`.
