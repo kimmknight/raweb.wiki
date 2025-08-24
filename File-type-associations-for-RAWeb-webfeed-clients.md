@@ -9,7 +9,7 @@ RAWeb can associate file types on clients to RemoteApps. For example, you can co
 * RDP files need to have file types listed within.
 * RemoteApps on host must be configured to allow command line parameters.
 
-File type associations **will not work** if you configure the webfeed URL via the RemoteApp and Desktop Connections control panel! You **must** configure it via policy.
+File type associations **will not work** if you configure the webfeed URL via the RemoteApp and Desktop Connections control panel! You **must** configure it via policy. If you cannot configure the policy, you may be able to use [Kelbin Tegelaar's workaround](https://www.cyberdrain.com/adding-remote-app-file-associations-via-powershell/).
 
 ## Add file types to RDP files
 
