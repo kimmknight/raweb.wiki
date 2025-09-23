@@ -1,6 +1,6 @@
 ## Supported host machines
 
-RAWeb can be hosted on any modern 64-bit Windows device. The primary requirement is the device must support Internet Information Services (IIS) 10 and .NET Framework 4.0. Windows Server 2016 and Windows 10 Version 1607 are the first versions to meet these requirements.
+RAWeb can be hosted on any modern 64-bit Windows device. The primary requirement is the device must support Internet Information Services (IIS) 10 and .NET Framework 4.6.2 or newer. Windows Server 2016 and Windows 10 Version 1607 are the first versions to meet these requirements.
 
 ## Authenticiation scenarios
 
