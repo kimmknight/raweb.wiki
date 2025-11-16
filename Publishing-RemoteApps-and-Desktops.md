@@ -1,3 +1,12 @@
+The wiki has moved. See https://raweb.app/docs/publish-resources/ for the latest documentation.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+# [OUTDATED] Publishing RemoteApps and Desktops
+
 By default, RAWeb will install to **C:\\inetpub\RAWeb**. This guide assumes that RAWeb is installed to the default location.
 
 RAWeb can publish RDP files from any device. RAWeb can also publish RemoteApps soecified in the registry.
