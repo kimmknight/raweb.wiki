@@ -1,5 +1,5 @@
 <br />
-The wiki has moved. See [raweb.app/docs](https://raweb.app/docs).
+The wiki has moved. See <a href="https://raweb.app/docs">raweb.app/docs<a>.
 <br />
 <details>
 <summary><b>Old documentation</b></summary>
