@@ -1,5 +1,8 @@
-<br/>
-<b>Documentation</b>
+<br />
+The wiki has moved. See [raweb.app/docs](https://raweb.app/docs).
+<br />
+<details>
+<summary><b>Old documentation</b></summary>
 
 * [Publishing RemoteApps and Desktops](https://github.com/kimmknight/raweb/wiki/Publishing-RemoteApps-and-Desktops)
   - [File type associations](https://github.com/kimmknight/raweb/wiki/File-type-associations-for-RAWeb-webfeed-clients)
@@ -17,4 +20,5 @@
 <li><a href="https://github.com/kimmknight/raweb/wiki/Setup-RAWeb-Web-Interface">Set up the RAWeb web interface</a></li>
 <li><a href="https://github.com/kimmknight/raweb/wiki/Setup-RAWeb-Webfeed-with-a-Self-Signed-Certificate">Set up a self-signed certificate</a></li>
 </ul>
+</details>
 </details>
