@@ -1,4 +1,12 @@
-# Setup RAWeb Webfeed with a Self-Signed Certificate
+The wiki has moved. See https://raweb.app/docs/installation/ for the latest documentation. \
+The installation process now automatically creates the self-signed certificate.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+# [OUTDATED] Set up RAWeb Webfeed with a Self-Signed Certificate
 
 By connecting to a Webfeed, Windows and mobile clients automatically create shortcuts (in the Start Menu) for every RemoteApp and Remote Desktop Connection that is made available through RAWeb.
 
