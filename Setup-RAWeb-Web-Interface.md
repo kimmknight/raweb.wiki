@@ -1,4 +1,11 @@
-# Setup RAWeb Web Interface
+The wiki has moved. See https://raweb.app/docs/installation/ for the latest documentation.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+# [OUTDATED] Setup RAWeb Web Interface
 
 This will guide you through setting up RAWeb on the default web site in IIS on Win 8. Steps may vary slightly between operating systems.
 
