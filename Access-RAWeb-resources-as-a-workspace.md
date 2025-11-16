@@ -1,3 +1,12 @@
+The wiki has moved. See https://raweb.app/docs/workspaces/ for the latest documentation.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+# [OUTDATED] Access RAWeb resources as a workspace
+
 In addition to accessing resources from the RAWeb web interface, you can also access resources via:
 - RemoteApp and Desktop Connections (RADC) on Windows
 - Workspaces in Windows App (formerly Microsoft Remote Desktop) on macOS, Android, iOS, and iPadOS
