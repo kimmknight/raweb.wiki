@@ -1,3 +1,12 @@
+The wiki has moved. See https://raweb.app/docs/uninstall/ for the latest documentation.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+# [OUTDATED] Uninstall RAWeb
+
 **Part 1. Remove from RAWeb virtual application**
 
 1. Open Internet Information Services (IIS) Manager.
