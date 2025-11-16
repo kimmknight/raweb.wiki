@@ -1,3 +1,12 @@
+The wiki has moved. See https://raweb.app/docs/publish-resources/resource-folder-permissions/ for the latest documentation.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+# [OUTDATED] Configuring user‐based access to resources in the resources folder
+
 **Summary:**
 
 * RAWeb users (or groups) should *only* have **List folder contents** permissions on the **App_Data\resources** directory (disable inheritance).
